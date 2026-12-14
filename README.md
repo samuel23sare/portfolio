@@ -1,20 +1,75 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 
-# Run and deploy your AI Studio app
+# Samuel Hindeso | Personal Portfolio
 
-This contains everything you need to run your app locally.
+Welcome to my personal developer portfolio!
 
-View your app in AI Studio: https://ai.studio/apps/71a6242d-a343-4f25-82cb-42776bb30db3
+This project showcases my skills, services, projects, and experience in software development, backend engineering, and AI.
+
+## About
+
+I am an IT student at Haramaya University, Ethiopia, interested in building modern software systems, backend applications, and AI-powered solutions.
+
+## Technologies
+
+- React
+- TypeScript
+- Vite
+- CSS
+- Node.js
+
+## Features
+
+- Modern responsive portfolio
+- About me section
+- Projects showcase
+- Skills and services
+- Contact section
+- Social media links
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+### Prerequisites
 
+- Node.js
+- npm
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/samuel23sare/portfolio.git
+   ```
+
+2. Enter the project directory:
+
+   ```bash
+   cd portfolio
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Configure environment variables if required.
+
+   Check `.env.example` for the required variables.
+   Never upload your real API keys or passwords.
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Author
+
+**Samuel Hindeso**
+
+GitHub: https://github.com/samuel23sare
+
+---
+
+Built with React and TypeScript.
